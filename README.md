@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.mediafire.com/file/m3irwu973tnr9f3/DiscoElysium.zip/file">
+  <a href="https://www.mediafire.com/file/ri32oiibqro7wsk/DiscoElysium.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
@@ -25,7 +25,7 @@ Organize quests, keep track of conversations, explore the game's skill system, r
 ## 📥 DOWNLOAD
 
 <p align="center">
-  <a href="https://www.mediafire.com/file/m3irwu973tnr9f3/DiscoElysium.zip/file">
+  <a href="https://www.mediafire.com/file/ri32oiibqro7wsk/DiscoElysium.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
@@ -109,7 +109,7 @@ Plan a detective build around your strengths and preferred dialogue options.
 | 🌌 The Unconventional Detective | Inland Empire, Shivers, and Conceptualization |
 
 <p align="center">
-  <a href="https://www.mediafire.com/file/m3irwu973tnr9f3/DiscoElysium.zip/file">
+  <a href="https://www.mediafire.com/file/ri32oiibqro7wsk/DiscoElysium.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
@@ -298,10 +298,9 @@ Yes. The build planner and decision journal concept can help you explore alterna
 # ⬇️ DOWNLOAD DISCO ELYSIUM ULTIMATE TOOLKIT ( Password: 2026 ) 
 
 <p align="center">
-  <a href="https://www.mediafire.com/file/m3irwu973tnr9f3/DiscoElysium.zip/file">
+  <a href="https://www.mediafire.com/file/ri32oiibqro7wsk/DiscoElysium.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
-
 
 **SEO Keywords:** Disco Elysium, Disco Elysium companion, Disco Elysium toolkit, Disco Elysium guide, Revachol, Martinaise, skill reference, character build planner, quest tracker, dialogue journal, investigation guide, Thought Cabinet, detective RPG, narrative RPG, achievement checklist, story journal, RPG companion, PC gaming reference
