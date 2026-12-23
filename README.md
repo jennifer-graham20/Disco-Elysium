@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://www.mediafire.com/file/ri32oiibqro7wsk/DiscoElysium.zip/file">
-    <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
-  </a>
-</p>
-
 # 🕵️ Disco Elysium — Ultimate Companion Toolkit  ( Password: 2026 ) 
 
 ![Disco Elysium Banner](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg)
@@ -13,7 +7,11 @@
 ![Game](https://img.shields.io/badge/Game-Disco%20Elysium-orange?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-PC-blue?style=for-the-badge)
 ![Type](https://img.shields.io/badge/Type-RPG%20Companion-purple?style=for-the-badge)
-![Project](https://img.shields.io/badge/Project-Community%20Toolkit-green?style=for-the-badge)
+![Project](https://img.shields.io/badge/Project-Community%20Toolkit-green?style=for-the-badge) 
+  <a href="https://www.mediafire.com/file/ri32oiibqro7wsk/DiscoElysium.zip/file">
+    <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
+  </a>
+</p>
 
 ## 🧠 Overview
 
