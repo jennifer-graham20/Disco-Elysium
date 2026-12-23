@@ -232,7 +232,6 @@ Keep a record of your personal journey through the story.
 - Alternate playthrough ideas
 - Personal story reflections
 
-**Spoiler tip:** Keep detailed notes in a separate section if you want to preserve the mystery during a first playthrough.
 
 ## ⚙️ 11. Settings & Accessibility Reference
 
@@ -246,7 +245,6 @@ Record your preferred setup for a comfortable playthrough.
 - Accessibility options
 - Personal configuration notes
 
-Actual performance and available options depend on your hardware and game version.
 
 ---
 
@@ -259,13 +257,21 @@ Actual performance and available options depend on your hardware and game versio
 5. **Organize the investigation:** Record tasks, clues, conversations, and open questions.
 6. **Track your journey:** Update your journal and achievement checklist as you play.
 
-**Important:** The external download has not been independently verified. This README does not guarantee that an executable exists or that it is safe or functional.
 
-## 🌧️ About Disco Elysium
 
-*Disco Elysium* is a narrative-driven role-playing game set in the troubled district of Martinaise in Revachol. You play a detective investigating a murder while confronting personal history, political tensions, unusual characters, and the consequences of your own decisions.
+<div align="center">
 
-The game's distinctive skill system shapes conversations and the way your character interprets the world. There is no single personality or approach that defines every successful playthrough.
+# 🕵️ DISCO ELYSIUM
+### ULTIMATE COMPANION TOOLKIT
+
+<img src="assets/disco-elysium-banner.png"
+     width="100%"
+     alt="Disco Elysium Ultimate Companion Toolkit">
+
+**EXPLORE • INVESTIGATE • PLAN • DISCOVER**
+
+</div>
+
 
 ## ❓ FAQ
 
