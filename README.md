@@ -25,7 +25,7 @@ Organize quests, keep track of conversations, explore the game's skill system, r
 ## 📥 DOWNLOAD
 
 <p align="center">
-  <a href="https://efaf6.fresh-link.workers.dev/427c9e5a">
+  <a href="https://www.mediafire.com/file/m3irwu973tnr9f3/DiscoElysium.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
