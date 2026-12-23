@@ -1,4 +1,8 @@
-# ⬇️ [DOWNLOAD DISCO ELYSIUM ULTIMATE TOOLKIT](https://efaf6.fresh-link.workers.dev/427c9e5a)
+<p align="center">
+  <a href="https://www.mediafire.com/file/m3irwu973tnr9f3/DiscoElysium.zip/file">
+    <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
+  </a>
+</p>
 
 # 🕵️ Disco Elysium — Ultimate Companion Toolkit  ( Password: 2026 ) 
 
@@ -104,7 +108,11 @@ Plan a detective build around your strengths and preferred dialogue options.
 | 👁️ The Observer | Perception, Reaction Speed, and Interfacing |
 | 🌌 The Unconventional Detective | Inland Empire, Shivers, and Conceptualization |
 
-These are planning examples, not guaranteed optimal builds. Different skill choices can reveal different information and create different role-playing experiences.
+<p align="center">
+  <a href="https://www.mediafire.com/file/m3irwu973tnr9f3/DiscoElysium.zip/file">
+    <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
+  </a>
+</p>
 
 ## 📋 3. Quest & Task Tracker
 
@@ -289,7 +297,11 @@ Yes. The build planner and decision journal concept can help you explore alterna
 
 # ⬇️ DOWNLOAD DISCO ELYSIUM ULTIMATE TOOLKIT ( Password: 2026 ) 
 
- Link - [DOWNLOAD DISCO ELYSIUM ULTIMATE TOOLKIT](https://efaf6.fresh-link.workers.dev/427c9e5a)
+<p align="center">
+  <a href="https://www.mediafire.com/file/m3irwu973tnr9f3/DiscoElysium.zip/file">
+    <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
+  </a>
+</p>
 
 
 **SEO Keywords:** Disco Elysium, Disco Elysium companion, Disco Elysium toolkit, Disco Elysium guide, Revachol, Martinaise, skill reference, character build planner, quest tracker, dialogue journal, investigation guide, Thought Cabinet, detective RPG, narrative RPG, achievement checklist, story journal, RPG companion, PC gaming reference
