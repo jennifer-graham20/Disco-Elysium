@@ -264,42 +264,13 @@ Record your preferred setup for a comfortable playthrough.
 # 🕵️ DISCO ELYSIUM
 ### ULTIMATE COMPANION TOOLKIT
 
-<img src="assets/disco-elysium-banner.png"
-     width="100%"
-     alt="Disco Elysium Ultimate Companion Toolkit">
+<img width="1672" height="941" alt="a_cinematic_painterly_noir_detective_themed_prom" src="https://github.com/user-attachments/assets/2f4b83fc-4155-4e97-828c-88dd15579d4e" />
 
 **EXPLORE • INVESTIGATE • PLAN • DISCOVER**
 
 </div>
 
 
-## ❓ FAQ
-
-**Q: Is this an official Disco Elysium application?**
-
-No. This is an unofficial fan-oriented companion project concept and is not affiliated with or endorsed by the game's rights holders.
-
-**Q: Does it include cheats or game modifications?**
-
-The described modules focus on reference information, character planning, task tracking, and personal notes. No game modification, cheat functionality, or automated gameplay capability is verified.
-
-**Q: Can it automatically complete quests or dialogue checks?**
-
-No such functionality is claimed. The quest tracker and skill reference are intended to help organize your own playthrough.
-
-**Q: Does the guide contain spoilers?**
-
-The planned reference structure can include spoiler-sensitive information. Keep detailed story notes separate if you want to avoid spoilers during your first playthrough.
-
-**Q: Is the download guaranteed to be safe?**
-
-No. The external destination has not been independently verified. Review the source and scan downloaded files before opening them.
-
-**Q: Is this useful for a second playthrough?**
-
-Yes. The build planner and decision journal concept can help you explore alternative skills, conversations, and role-playing approaches.
-
----
 
 # ⬇️ DOWNLOAD DISCO ELYSIUM ULTIMATE TOOLKIT ( Password: 2026 ) 
 
@@ -309,4 +280,22 @@ Yes. The build planner and decision journal concept can help you explore alterna
   </a>
 </p>
 
-**SEO Keywords:** Disco Elysium, Disco Elysium companion, Disco Elysium toolkit, Disco Elysium guide, Revachol, Martinaise, skill reference, character build planner, quest tracker, dialogue journal, investigation guide, Thought Cabinet, detective RPG, narrative RPG, achievement checklist, story journal, RPG companion, PC gaming reference
+
+## 🌐 Keywords
+
+#DiscoElysium #DiscoElysiumCompanion #DiscoElysiumToolkit
+#DiscoElysiumGuide #Revachol #Martinaise
+#SkillReference #CharacterBuildPlanner #QuestTracker
+#DialogueJournal #InvestigationGuide #ThoughtCabinet
+#DetectiveRPG #NarrativeRPG #AchievementChecklist
+#StoryJournal #RPGCompanion #PCGaming #GamingToolkit
+#UltimateCompanionToolkit #DiscoElysium2026
+
+**SEO Tags:**
+Disco Elysium, Disco Elysium Companion, Disco Elysium Toolkit,
+Disco Elysium Guide, Revachol Map, Martinaise Guide,
+Skill Reference, Character Build Planner, Quest Tracker,
+Dialogue Journal, Investigation Guide, Thought Cabinet,
+Detective RPG, Narrative RPG, Achievement Checklist,
+Story Journal, RPG Companion, PC Gaming Reference
+
