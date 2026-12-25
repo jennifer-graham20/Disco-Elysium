@@ -216,8 +216,6 @@ Track your achievements and optional completion goals.
 - Personal challenge tracking
 - Final completion review
 
-The checklist is intended for manual tracking. No automatic achievement unlocking is claimed.
-
 ## 📖 10. Story & Decision Journal
 
 Keep a record of your personal journey through the story.
@@ -243,17 +241,6 @@ Record your preferred setup for a comfortable playthrough.
 - Accessibility options
 - Personal configuration notes
 
-
----
-
-## 🚀 Quick Start
-
-1. **Download:** Open the link at the top of this README.
-2. **Verify:** Review the destination and the source of any downloaded files.
-3. **Review requirements:** Check the actual project's documentation and supported environment.
-4. **Choose your approach:** Plan a detective build based on your preferred skills.
-5. **Organize the investigation:** Record tasks, clues, conversations, and open questions.
-6. **Track your journey:** Update your journal and achievement checklist as you play.
 
 
 
