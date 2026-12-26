@@ -8,7 +8,8 @@
 ![Platform](https://img.shields.io/badge/Platform-PC-blue?style=for-the-badge)
 ![Type](https://img.shields.io/badge/Type-RPG%20Companion-purple?style=for-the-badge)
 ![Project](https://img.shields.io/badge/Project-Community%20Toolkit-green?style=for-the-badge) 
-  <a href="https://www.mediafire.com/file/ri32oiibqro7wsk/DiscoElysium.zip/file">
+<p align="center">
+  <a href="https://www.mediafire.com/file/88x4a0hvn45jkr9/DiscoElysium.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
@@ -23,12 +24,10 @@ Organize quests, keep track of conversations, explore the game's skill system, r
 ## 📥 DOWNLOAD
 
 <p align="center">
-  <a href="https://www.mediafire.com/file/ri32oiibqro7wsk/DiscoElysium.zip/file">
+  <a href="https://www.mediafire.com/file/88x4a0hvn45jkr9/DiscoElysium.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
-
----
 
 ## ✨ Features  ( Password: 2026 ) 
 
@@ -106,11 +105,6 @@ Plan a detective build around your strengths and preferred dialogue options.
 | 👁️ The Observer | Perception, Reaction Speed, and Interfacing |
 | 🌌 The Unconventional Detective | Inland Empire, Shivers, and Conceptualization |
 
-<p align="center">
-  <a href="https://www.mediafire.com/file/ri32oiibqro7wsk/DiscoElysium.zip/file">
-    <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
-  </a>
-</p>
 
 ## 📋 3. Quest & Task Tracker
 
@@ -260,7 +254,7 @@ Record your preferred setup for a comfortable playthrough.
 # ⬇️ DOWNLOAD DISCO ELYSIUM ULTIMATE TOOLKIT ( Password: 2026 ) 
 
 <p align="center">
-  <a href="https://www.mediafire.com/file/ri32oiibqro7wsk/DiscoElysium.zip/file">
+  <a href="https://www.mediafire.com/file/88x4a0hvn45jkr9/DiscoElysium.zip/file">
     <img src="https://img.shields.io/badge/DOWNLOAD-NOW-brightgreen?style=for-the-badge&logo=download" alt="Download">
   </a>
 </p>
